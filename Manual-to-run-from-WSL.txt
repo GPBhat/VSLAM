@@ -1,0 +1,9 @@
+Open Power Shell 
+Type wsl  # Windows Subsystem for Linux
+The two eyes will get started, we can close those two eyes alert box. These two alert box are required for displaying UI (graphs, videos, and images) in wsl
+Then in the terminal activate conda - > conda activate ORB-SLAM
+cd mnt/c/V_Slam/V_Slam/SmallModel
+if you want to edit the python file - > gedit small_data_yahs.py
+Then press ctrl+s and ctrl+q
+then for executing the python file - > python3 small_data_yahs.py
+

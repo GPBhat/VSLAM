@@ -1,0 +1,977 @@
+    1  conda list
+    2  conda search "^python$"
+    3  conda create –n yolov8 python=3.9
+    4  conda create -n yolov8 python=3.9
+    5  conda activate yolov8
+    6  sudo apt update
+    7  conda create –n yolov8 python=3.9
+    8  cd /tmp
+    9  curl https://repo.anaconda.com/archive/Anaconda3-2024.02-1-Linux-x86_64.sh --output anaconda.sh
+   10  sha256sum anaconda.sh
+   11  bash anaconda.sh
+   12  conda activate yolov8
+   13  pip install ultralytics
+   14  conda deactivate
+   15  LS
+   16  ls
+   17  conda activate yolov8
+   18  yolo task=detect mode=predict model=yolov8n.pt source=img.jpg
+   19  ls
+   20  cd GPB/
+   21  ls
+   22  cd PhD\ 2022/
+   23  ls
+   24  cd ODMODELS/
+   25  ls
+   26  yolo task=detect mode=predict model=yolov8n.pt source=img.jpg
+   27  conda remove -n base --all
+   28  conda dectivate
+   29  conda deactivate
+   30  conda remove -n base --all
+   31  conda remove -n yolov8 --all
+   32  conda deactivate base
+   33  conda deactivate
+   34  conda remove -n base --all
+   35  conda activate base
+   36  conda deactivate
+   37  wsl
+   38  WLS
+   39  wls
+   40  wsl
+   41  exit
+   42  conda remove scipy
+   43  ls
+   44  cd GPB/
+   45  ls
+   46  cd
+   47  ls
+   48  sudo rm -rf anaconda3/
+   49  ls
+   50  conda deactivate
+   51  exit
+   52  conda activate base
+   53  sudo docker build --tag yolov8-docker .
+   54  git --version
+   55  Bash
+   56  sudo apt-get install git
+   57  git clone https://github.com/reydee2020/YOLOv8-Image-Segmentation-Object-Detection-and-Tracking.git
+   58  ls
+   59  cd YOLOv8-Image-Segmentation-Object-Detection-and-Tracking/
+   60  ls
+   61  docker build - < Dockerfile
+   62  ls
+   63  docker build - < Dockerfile
+   64  ls
+   65  docker build - < Dockerfile
+   66  cat Dockerfile 
+   67  gedit Dockerfile 
+   68  nano Dockerfile 
+   69  docker build - < Dockerfile
+   70  nano Dockerfile 
+   71  docker build - < Dockerfile
+   72  Get-Content Dockerfile | docker build -
+   73  docker build .
+   74  docker scout quickview
+   75  ls
+   76  python --version
+   77  python3 --version
+   78  python3
+   79  sudo docker build --tag yolov8-docker .
+   80  docker ps -a
+   81  cd YOLOv8-Image-Segmentation-Object-Detection-and-Tracking/
+   82  docker build - < Dockerfile
+   83  Get-Content Dockerfile | docker build -
+   84  wsl.exe -1 -v
+   85  docker ps
+   86  ls
+   87  cd YOLOv8-Image-Segmentation-Object-Detection-and-Tracking/
+   88  docker ps
+   89  ls
+   90  cat Dockerfile 
+   91  cd ..
+   92  sudo apt update
+   93  sudo apt install docker.io -y
+   94  sudo systemctl enable docker
+   95  sudo systemctl start docker
+   96  docker --version
+   97  sudo usermod -aG docker $USER
+   98  sudo service docker restart
+   99  docker ps
+  100  cd YOLOv8-Image-Segmentation-Object-Detection-and-Tracking/
+  101  ls
+  102  exit
+  103  cd YOLOv8-Image-Segmentation-Object-Detection-and-Tracking/
+  104  ls
+  105  docker build -t Dockerfile
+  106  cat README.md 
+  107  cd ..
+  108  docker build -t <YOLOv8-Image-Segmentation-Object-Detection-and-Tracking/Dockerfile>
+  109  docker pull bmarghescu/yolov8-docker
+  110  docker run -d --gpus all --name yolov8-docker -p 80:8501 bmarghescu/yolov8-docker:latest
+  111  sudo systemctl restart docker
+  112  sudo snap remove docker
+  113  cd YOLOv8-Image-Segmentation-Object-Detection-and-Tracking/
+  114  ls
+  115  docker run -it --rm -v "$PWD":/app python:3.11 pip install -r requirements.txt
+  116  python --version
+  117  python3 --version
+  118  docker run -it --rm -v "$PWD":/YOLOv8-Image-Segmentation-Object-Detection-and-Tracking python:3.10 pip install -r requirements.txt
+  119  ls
+  120  cat README.md 
+  121  t=ultralytics/ultralytics:latest
+  122  sudo docker pull $t
+  123  sudo docker run -it --ipc=host --gpus all $t
+  124  sudo docker run -it --ipc=host --gpus '"device=2,3"' $t
+  125  sudo apt update && sudo apt install -y nvidia-docker2
+  126  sudo apt list --upgradable
+  127  sudo service docker start
+  128  sudo docker run -it --ipc=host --gpus '"device=2,3"' $t
+  129  sudo docker run -it --ipc=host --gpus '"device=1,2"' $t
+  130  sudo docker run -it --ipc=host --gpus '"device=0,1"' $t
+  131  nvidia-smi
+  132  docker run hello-world
+  133  docker run -it ubuntu bash
+  134  sudo apt-get install -y nvidia-container-toolkit
+  135  sudo service docker start
+  136  sudo mkdir /sys/fs/cgroup/systemd
+  137  sudo mount -t cgroup -o none,name=systemd cgroup /sys/fs/cgroup/systemd
+  138  sudo service docker stop
+  139  docker run --gpus all nvcr.io/nvidia/k8s/cuda-sample:nbody nbody -gpu -benchmark
+  140  uname -a
+  141  docker -v
+  142  df -h | grep /dev/shm
+  143  cat /boot/config-$(uname -r) | grep -i seccomp
+  144  $ distribution=$(. /etc/os-release;echo $ID$VERSION_ID)       && curl -s -L https://nvidia.github.io/libnvidia-container/gpgkey | sudo apt-key add -       && curl -s -L https://nvidia.github.io/libnvidia-container/$distribution/libnvidia-container.list | sudo tee /etc/apt/sources.list.d/nvidia-container-toolkit.list
+  145  distribution=$(. /etc/os-release;echo $ID$VERSION_ID)       && curl -s -L https://nvidia.github.io/libnvidia-container/gpgkey | sudo apt-key add -       && curl -s -L https://nvidia.github.io/libnvidia-container/$distribution/libnvidia-container.list | sudo tee /etc/apt/sources.list.d/nvidia-container-toolkit.list
+  146  sudo apt-get update
+  147  sudo apt-get install -y nvidia-docker2
+  148  sudo systemctl restart docker
+  149  sudo docker run -it --ipc=host --gpus '"device=1,2"' $t
+  150  sudo docker run -it --ipc=host --gpus '"device=2,3"' $t
+  151  sudo docker run -it --ipc=host --gpus '"device=0,1"' $t
+  152  docker run --shm-size 2GB -it --gpus all docurdt/heal (base) root@9f66ed7b7c1b:/Workspace#
+  153  docker run --shm-size 2GB -it --gpus all docurdt/heal
+  154  Start-Process 'Docker Desktop Installer.exe' -Wait uninstall
+  155  power shell
+  156  wsl
+  157  lscpi | grep VGA
+  158  cat /proc/version 
+  159  lspci | grep VGA
+  160  sudo lshw -numeric -C display
+  161  https://github.com/CodingMantras/yolov8-streamlit-detection-tracking.git
+  162  git clone https://github.com/CodingMantras/yolov8-streamlit-detection-tracking.git
+  163  ls
+  164  cd YOLOv8-Image-Segmentation-Object-Detection-and-Tracking/
+  165  ls
+  166  cd ..
+  167  cd yolov8-streamlit-detection-tracking/
+  168  sudo mkdir weights
+  169  ls
+  170  cd weights/
+  171  ls
+  172  cd ..
+  173  pip install ultralytics streamlit pytube
+  174  sudo apt install python3-pip
+  175  cd yolov8-streamlit-detection-tracking/
+  176  ls
+  177  streamlit run app.py
+  178  pip install ultralytics streamlit pytube
+  179  streamlit run app.py
+  180  python3 -m streamlit run app.py 
+  181  sudo apt install libgl1-mesa-glsx
+  182  sudo apt install libgl1-mesa-glx
+  183  python3 -m streamlit run app.py 
+  184  cd /tmp
+  185  curl https://repo.anaconda.com/archive/Anaconda3-2021.11-Linux-x86_64.sh --output anaconda.sh
+  186  sha256sum anaconda.sh
+  187  bash anaconda.sh
+  188  source ~/.bashrc
+  189  conda search "^python$"
+  190  conda create --name yolov8 python=3.9
+  191  conda activate yolov8
+  192  python --version
+  193  conda info --envs
+  194  pip install ultralytics
+  195  cls
+  196  python3
+  197  yolo task=detect mode=predict model=yolov8n.pt source=img.jpg
+  198  ls
+  199  cd
+  200  ls
+  201  cd anaconda3/
+  202  ls
+  203  cd envs/
+  204  ls
+  205  cd yolov8/
+  206  ls
+  207  cd
+  208  cd /home/gpb/
+  209  ls
+  210  nvcc --version
+  211  ls
+  212  cd /home/gpb/
+  213  ls
+  214  cd anaconda3/
+  215  ls
+  216  cd bin/
+  217  ls
+  218  cd ..
+  219  pwd
+  220  sudo mkdir yolo8-zeen
+  221  ls
+  222  cd yolo8-zeen/
+  223  mkdir weights
+  224  sudo mkdir weights
+  225  ls
+  226  cd 
+  227  ls
+  228  cd /home/
+  229  ls
+  230  cd 
+  231  cd C:
+  232  ls
+  233  cd yolo8-zeen/
+  234  ls
+  235  cd weights/
+  236  ls
+  237  sudo cp "C:\Users\GuruPrasad\GPB\PhD 2022\YOLO8-Zeeshan\yolov8l.pt" /home/gpb/yolo8-zeen/weights/
+  238  ls /mnt
+  239  cd /mnt/c/Users/GuruPrasad/GPB/PhD\ 2022/YOLO8-Zeeshan/
+  240  cd
+  241  pwd
+  242  sudo cp /mnt/c/Users/GuruPrasad/GPB/PhD 2022/YOLO8-Zeeshan/yolov8l.pt /home/gpb/yolo8-zeen/weights/
+  243  sudo cp /mnt/c/Users/GuruPrasad/GPB/PhD\2022/YOLO8-Zeeshan/yolov8l.pt /home/gpb/yolo8-zeen/weights/
+  244  sudo cp /mnt/c/Users/GuruPrasad/GPB/PhD\2022/YOLO8-Zeeshan/yolov8m.pt /home/gpb/yolo8-zeen/weights/
+  245  sudo cp /mnt/c/Users/GuruPrasad/GPB/PhD-2022/YOLO8-Zeeshan/yolov8m.pt /home/gpb/yolo8-zeen/weights/
+  246  sudo cp /mnt/c/Users/GuruPrasad/GPB/PhD-2022/YOLO8-Zeeshan/yolov8l.pt /home/gpb/yolo8-zeen/weights/
+  247  sudo cp /mnt/c/Users/GuruPrasad/GPB/PhD-2022/YOLO8-Zeeshan/yolov8n.pt /home/gpb/yolo8-zeen/weights/
+  248  sudo cp /mnt/c/Users/GuruPrasad/GPB/PhD-2022/YOLO8-Zeeshan/yolov8s.pt /home/gpb/yolo8-zeen/weights/
+  249  sudo cp /mnt/c/Users/GuruPrasad/GPB/PhD-2022/YOLO8-Zeeshan/yolov8x.pt /home/gpb/yolo8-zeen/weights/
+  250  cd yolo8-zeen/weights/
+  251  sudo cp /mnt/c/Users/GuruPrasad/GPB/PhD-2022/YOLO8-Zeeshan/test-image.jpeg /home/gpb/yolo8-zeen/weights/
+  252  ls
+  253  sudo yolo task=detect mode=predict model=yolov8n.pt source=test-image.jpeg
+  254  yolo task=detect mode=predict model=yolov8n.pt source=test-image.jpeg
+  255  gvim /home/gpb/anaconda3/envs/yolov8/lib/python3.9/pathlib.py
+  256  nano /home/gpb/anaconda3/envs/yolov8/lib/python3.9/pathlib.py
+  257  sudo apt install vim
+  258  gvim /home/gpb/anaconda3/envs/yolov8/lib/python3.9/pathlib.py
+  259  vim /home/gpb/anaconda3/envs/yolov8/lib/python3.9/pathlib.py
+  260  conda activate yolo8
+  261  conda activate yolov8
+  262  sudo activate yolov8
+  263  ls
+  264  exit
+  265  ls
+  266  exit
+  267  ls
+  268  cd /home/gpb/yolo8-zeen/
+  269  ls
+  270  cd weights/
+  271  ls
+  272  gedit /usr/lib/python3.10/pathlib.py
+  273  sudo apt install  gedit
+  274  gedit /usr/lib/python3.10/pathlib.py
+  275  python3 --version
+  276  gedit /usr/lib/python3/dist-packages/
+  277  cd /usr/lib/python3/
+  278  ls
+  279  cd dist-packages/
+  280  ls
+  281  gedit /usr/lib/python3.10/pathlib.py
+  282  cd
+  283  ls
+  284  cd yolo8-zeen/
+  285  cd weights/
+  286  python3
+  287  ls
+  288  cd ..
+  289  cd weights/
+  290  cd
+  291  sudo chmod -R 777 yolo8-zeen/*
+  292  cd yolo8-zeen/
+  293  cd weights/
+  294  ls
+  295  test.py
+  296  gedit test.py
+  297  python3 test.py
+  298  ls
+  299  cd runs/detect/train
+  300  ls
+  301  cd ..
+  302  cd train2/
+  303  ls
+  304  cd ..
+  305  ls
+  306  cat test.py 
+  307  sudo gedit pretrained.py
+  308  python3 pretrained.py
+  309  ls
+  310  sudo gedit test.py 
+  311  python3 test.py 
+  312  python3 pretrained.py
+  313  cd
+  314  ls
+  315  cd /mnt/c/Users/GuruPrasad/yolov8-streamlit-detection-tracking/
+  316  ls
+  317  cd datasets/
+  318  ls
+  319  cd coco
+  320  ls
+  321  cd labels/
+  322  ls
+  323  cd val2017/
+  324  ls
+  325  cd ../
+  326  cd ../..
+  327  ls
+  328  sudo mv yolov8-streamlit-detection-tracking/* /mnt/c/Users/GuruPrasad/Documents/
+  329  cd Documents/
+  330  ls
+  331  cd datasets/
+  332  ls
+  333  cd ..
+  334  ls
+  335  cd yolov8-streamlit-detection-tracking/
+  336  ls
+  337  cd..
+  338  cd ..
+  339  sudo rm -r yolov8-streamlit-detection-tracking/
+  340  cd
+  341  ls
+  342  cd yolo8-zeen/
+  343  ls
+  344  cd weights/
+  345  ls
+  346  python3 pretrained.py 
+  347  pwd
+  348  cd
+  349  cd /mnt/c/Users/GuruPrasad/
+  350  sudo cp -r /home/gpb/yolo8-zeen/ /mnt/c/Users/GuruPrasad/
+  351  ls
+  352  sudo rm -r yolov8-streamlit-detection-tracking/
+  353  cd yolo8-zeen/
+  354  cd weights/
+  355  python3 pretrained.py 
+  356  cd ..
+  357  ls
+  358  cd yolo8-zeen/
+  359  ls
+  360  cd weights/
+  361  ls
+  362  cd runs/
+  363  ls
+  364  cd detect/
+  365  ls
+  366  cd train8/
+  367  ls
+  368  cd ..
+  369  cd train7/
+  370  ls
+  371  cd weights/
+  372  ls
+  373  cd ..
+  374  cd
+  375  ls
+  376  cd yolo8-zeen/
+  377  ls
+  378  cd weights/
+  379  sudo gedit pretrained.py 
+  380  sudo gedit pretrained-coco.py 
+  381  python3 pretrained.py 
+  382  cd
+  383  cd /mnt/c/Users/GuruPrasad/yolov8-streamlit-detection-tracking/
+  384  sudo gedit val.py
+  385  python3 val.py
+  386  sudo gedit val.py
+  387  python3 val.py
+  388  sudo gedit val.py
+  389  python3 val.py
+  390  sudo gedit predict.py
+  391  python3 predict.py
+  392  ls
+  393  yolo val model=yolov8n.pt or model('yolov8n.pt').val()
+  394  yolo val model=yolov8n.pt or model=yolov8n.pt.val()
+  395  sudo gedit validate-coco.py
+  396  cd runs/detect/train/weights/
+  397  ls
+  398  pwd
+  399  cd ..
+  400  sudo gedit validate-coco.py
+  401  sudo mv validate-coco.py validate-train.py
+  402  ls
+  403  python3 validate-train.py
+  404  sudo gedit validate-arguments.py
+  405  python3 validate-arguments.py
+  406  ls
+  407  cd datasets/
+  408  ls
+  409  cd coco
+  410  ls
+  411  cd labels/
+  412  ls
+  413  cd train2017/
+  414  ls
+  415  cd ..
+  416  ls
+  417  cd coco8
+  418  ls
+  419  cd images/
+  420  ls
+  421  cd val/
+  422  ls
+  423  cd ..
+  424  ls
+  425  cd runs/detect/
+  426  ls
+  427  cd val
+  428  ls
+  429  cd ..
+  430  ls
+  431  cat predict.py 
+  432  python3 predict.py 
+  433  cat yolov8l.pt 
+  434  61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c1;1;128;128;1;0x61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c
+  435  conda activate yolov8
+  436  ls
+  437  cd yolo8-zeen/
+  438  ls
+  439  cd weights/
+  440  ls
+  441  cd ..
+  442  cd yolov8-streamlit-detection-tracking/
+  443  ls
+  444  from ultralytics import YOLO
+  445  # Create a new YOLO model from scratch
+  446  model = YOLO('yolov8n.yaml')
+  447  # Load a pretrained YOLO model (recommended for training)
+  448  model = YOLO('yolov8n.pt')
+  449  # Train the model using the 'coco8.yaml' dataset for 3 epochs
+  450  results = model.train(data='coco8.yaml', epochs=3)
+  451  # Evaluate the model's performance on the validation set
+  452  results = model.val()
+  453  # Perform object detection on an image using the model
+  454  results = model('https://ultralytics.com/images/bus.jpg')
+  455  # Export the model to ONNX format
+  456  success = model.export(format='onnx')
+  457  cd ..
+  458  cd yolo8-zeen/
+  459  ls
+  460  cd weights/
+  461  ls
+  462  sudo cp -r test.py yolov8l.pt yolov8m.pt yolov8n.pt yolov8s.pt yolov8x.pt /mnt/c/Users/GuruPrasad/yolov8-streamlit-detection-tracking/
+  463  cd ..
+  464  cd yolov8-streamlit-detection-tracking/
+  465  ls
+  466  sudo mv test.py model.py
+  467  ls
+  468  python3 model.py
+  469  conda activate yolov8
+  470  cd yolov8-streamlit-detection-tracking/
+  471  ls
+  472  yolo task=detect mode=predict model=yolov8n.pt source=bus.jpg
+  473  cd runs/detect/predict/
+  474  ls
+  475  yolo task=detect mode=predict model=yolov8n.pt source=bus.jpg conf=0.5
+  476  yolo task=detect mode=predict model=yolov8n.pt source=1.jpg conf=0.5
+  477  cd ..
+  478  ls
+  479  yolo task=detect mode=predict model=yolov8n.pt source=1.jpg conf=0.5
+  480  ls
+  481  cd runs/detect/predict2/
+  482  ls
+  483  cd..
+  484  cd ..
+  485  yolo task=detect mode=predict model=yolov8n.pt source=1.jpg conf=0.5 save_txt=true
+  486  yolo task=detect mode=predict model=yolov8n.pt source=1.jpg conf=0.5 save_crop=true
+  487  yolo task=detect mode=predict model=yolov8n.pt source=1.jpg conf=0.5 save_crop=true hide_labels=true hide_conf=true
+  488  yolo task=detect mode=predict model=yolov8s.pt source=0
+  489  ls
+  490  yolo task=detect mode=predict model=yolov8s.pt source='C:\Users\GuruPrasad\yolov8-streamlit-detection-tracking'
+  491  yolo task=detect mode=predict model=yolov8s.pt source='/mnt/c/Users/GuruPrasad/yolov8-streamlit-detection-tracking'
+  492  ls
+  493  cd runs/detect/
+  494  ls
+  495  cd predict6/
+  496  ls
+  497  cd 
+  498  cd /mnt/c/Users/GuruPrasad/yolov8-streamlit-detection-tracking
+  499  ls
+  500  sudo gedit main.py
+  501  python3 main.py 
+  502  cd
+  503  sudo apt-get install x11-apps
+  504  sudo gedit .bashrc 
+  505  conda activate yolov8
+  506  cd yolov8-streamlit-detection-tracking/
+  507  ls
+  508  cd images/
+  509  cd yolov8-streamlit-detection-tracking/
+  510  cd ..
+  511  cd videos/
+  512  ls
+  513  cd ..
+  514  ls
+  515  yolo task=detect mode=predict model=yolov8s.pt source=video.mp4 show=true
+  516  cd yolo
+  517  cd yolov8-streamlit-detection-tracking/
+  518  pwd
+  519  conda activate yolov8
+  520  cd yolov8-streamlit-detection-tracking/
+  521  ls
+  522  yolo task=segment mode=predict model=yolov8m-seg.pt source=1.jpg show=true
+  523  yolo task=segment mode=predict model=yolov8n-seg.pt source=1.jpg conf=0.5 save_txt=true
+  524  segment.metrics.box.map50
+  525  yolo.metrics.box.map50
+  526  source.metrics.box.map50
+  527  sudo gedit 1.py
+  528  python3 1.py
+  529  sudo gedit 1.py
+  530  python3 1.py
+  531  sudo gedit 1.py
+  532  python3 1.py
+  533  sudo gedit 1.py
+  534  python3 1.py
+  535  sudo gedit 1.py
+  536  python3 1.py
+  537  sudo gedit 1.py
+  538  python3 1.py
+  539  sudo gedit 1.py
+  540  python3 1.py
+  541  sudo gedit 1.py
+  542  python3 1.py
+  543  sudo gedit 1.py
+  544  python3 1.py
+  545  sudo gedit 1.py
+  546  python3 1.py
+  547  sudo gedit 1.py
+  548  python3 1.py
+  549  sudo gedit 1.py
+  550  python3 1.py
+  551  sudo gedit 1.py
+  552  python3 1.py
+  553  sudo gedit 1.py
+  554  ls
+  555  conda info --envs
+  556  df
+  557  ifconfig
+  558  sudo apt install net-tools
+  559  ls
+  560  exit
+  561  conda info --envs
+  562  python3 --version
+  563  python --version
+  564  conda create --name ORB-SLAM
+  565  conda activate ORB-SLAM
+  566  sudo add-apt-repository "deb http://security.ubuntu.com/ubuntu xenial-security main"
+  567  cat /etc/os-release
+  568  sudo apt update
+  569  sudo apt clean
+  570  sudo apt update
+  571  apt-get clean
+  572  sudo apt-get clean
+  573  sudo apt update
+  574  exit
+  575  sudo apt-get clean
+  576  sudo apt update
+  577  cat /etc/resolv.conf
+  578  sudo nano /etc/resolv.conf 
+  579  sudo apt-get clean
+  580  sudo apt update
+  581  cat /etc/apt/sources.list
+  582  /etc/apt/sources.list.d/
+  583  cd /etc/apt/sources.list.d/
+  584  ls
+  585  cat archive_uri-http_security_ubuntu_com_ubuntu-jammy.list 
+  586  sudo nano archive_uri-http_security_ubuntu_com_ubuntu-jammy.list 
+  587  sudo apt update
+  588  sudo apt-key list
+  589  cd
+  590  conda activate ORB-SLAM
+  591  sudo apt update
+  592  sudo apt-get install build-essential
+  593  sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev
+  594  sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libdc1394-22-dev libjasper-dev
+  595  sudo apt-get install python3-dev python3-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libdc1394-dev libjasper1 libjasper-dev
+  596  sudo apt-get install python3-dev python3-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libdc1394-dev libjasper-dev
+  597  sudo apt clean && sudo apt update
+  598  sudo apt-get install python3-dev python3-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libdc1394-dev libjasper-dev
+  599  sudo add-apt-repository universe multiverse
+  600  sudo apt clean && sudo apt update
+  601  sudo apt-get install python3-dev python3-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libdc1394-dev libjasper-dev
+  602  lsb_release -a
+  603  QR-test.py
+  604  sudo nano QR-test.py
+  605  python3 QR-test.py
+  606  ls
+  607  conda env list
+  608  source vvv/bin/activate
+  609  source ORB-SLAM/bin/activate
+  610  conda activate ORB-SLAM
+  611  ls
+  612  sudo apt update
+  613  sudo apt-get install build-essential
+  614  sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev
+  615  sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libdc1394-22-dev libjasper-dev
+  616  sudo apt-get install python3-dev python3-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libdc1394-22-dev libjasper-dev
+  617  python3 --version
+  618  sudo apt -y install libdc1394-22-dev
+  619  sudo apt-get install python3-dev python3-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libdc1394-dev libjasper-dev
+  620  sudo apt-get install python3-dev python3-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libdc1394-dev libjasper-22-dev
+  621  apt-cache search libjasper
+  622  sudo apt-get install python3-dev python3-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libdc1394-dev
+  623  sudo apt-get install libglew-dev libboost-all-dev libssl-dev
+  624  sudo apt install libeigen3-dev
+  625  cd ~
+  626  mkdir Dev && cd Dev
+  627  git clone https://github.com/opencv/opencv.git
+  628  cd opencv
+  629  git checkout 4.6.0
+  630  mkdir build
+  631  cd build
+  632  cmake -D CMAKE_BUILD_TYPE=Release -D WITH_CUDA=OFF -D CMAKE_INSTALL_PREFIX=/usr/local ..
+  633  make -j 1
+  634  sudo make install
+  635  cd ~/Dev
+  636  git clone https://github.com/stevenlovegrove/Pangolin.git
+  637  cd Pangolin
+  638  mkdir build
+  639  cd build
+  640  cmake .. -D CMAKE_BUILD_TYPE=Release
+  641  cd /home/gpb/Dev/Pangolin/build/CMakeFiles/
+  642  ls
+  643  cat CMakeOutput.log 
+  644  cd ..
+  645  cd build/
+  646  cmake .. -D CMAKE_BUILD_TYPE=Release
+  647  ls
+  648  cd
+  649  sudo apt-get install libepoxy-dev
+  650  cmake
+  651  cd Dev/Pangolin/cmake/
+  652  ls
+  653  cd ..
+  654  cd build/
+  655  ls
+  656  cd CMakeFiles/
+  657  ls
+  658  cd 3.22.1/
+  659  ls
+  660  cd ..
+  661  cmake .. -D CMAKE_BUILD_TYPE=Release
+  662  make -j 1
+  663  sudo make install
+  664  cd ~/Dev
+  665  git clone https://github.com/UZ-SLAMLab/ORB_SLAM3.git
+  666  cd ORB_SLAM3
+  667  sed -i 's/++11/++14/g' CMakeLists.txt
+  668  ./build.sh
+  669  cd ~
+  670  mkdir -p Datasets/EuRoc
+  671  cd Datasets/EuRoc/
+  672  wget -c http://robotics.ethz.ch/~asl-datasets/ijrr_euroc_mav_dataset/machine_hall/MH_01_easy/MH_01_easy.zip
+  673  mkdir MH01
+  674  unzip MH_01_easy.zip -d MH01/
+  675  sudo apt install unzip
+  676  unzip MH_01_easy.zip -d MH01/
+  677  cd ~/Dev/ORB_SLAM3
+  678  ./Examples/Monocular/mono_euroc ./Vocabulary/ORBvoc.txt ./Examples/Monocular/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Monocular/EuRoC_TimeStamps/MH01.txt dataset-MH01_mono
+  679  ls
+  680  cd Examples
+  681  ls
+  682  cd Monocular
+  683  ls
+  684  ./mono_euroc 
+  685  cd ..
+  686  echo $LD_LIBRARY_PATH
+  687  ldconfig
+  688  sudo ldconfig
+  689  ./Examples/Monocular/mono_euroc ./Vocabulary/ORBvoc.txt ./Examples/Monocular/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Monocular/EuRoC_TimeStamps/MH01.txt dataset-MH01_mono
+  690  ./Examples/Monocular-Inertial/mono_inertial_euroc ./Vocabulary/ORBvoc.txt ./Examples/Monocular-Inertial/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Monocular-Inertial/EuRoC_TimeStamps/MH01.txt dataset-MH01_monoi
+  691  ./Examples/Stereo/stereo_euroc ./Vocabulary/ORBvoc.txt ./Examples/Stereo/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Stereo/EuRoC_TimeStamps/MH01.txt dataset-MH01_stereo
+  692  ls
+  693  cd Vocabulary/
+  694  ls
+  695  cat ORBvoc.txt
+  696  cd ..
+  697  ./Examples/Stereo-Inertial/stereo_inertial_euroc ./Vocabulary/ORBvoc.txt ./Examples/Stereo-Inertial/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Stereo-Inertial/EuRoC_TimeStamps/MH01.txt dataset-MH01_stereoi
+  698  sudo apt install curl
+  699  cd ~/Desktop
+  700  cd
+  701  ls
+  702  python3 --version
+  703  cd ~/home
+  704  cd /home/
+  705  ls
+  706  curl https://bootstrap.pypa.io/2.7/get-pip.py --output get-pip.py
+  707  sudo curl https://bootstrap.pypa.io/2.7/get-pip.py --output get-pip.py
+  708  sudo python2 get-pip.py
+  709  python2 --version
+  710  sudo apt install python2
+  711  python2 --version
+  712  python3 --version
+  713  sudo python2 get-pip.py
+  714  sudo nano get-pip.py 
+  715  sudo curl https://bootstrap.pypa.io/pip/2.7/get-pip.py --output get-pip.py
+  716  sudo python2 get-pip.py
+  717  pip2.7 install numpy matplotlib
+  718  cd ~/Dev/ORB_SLAM3
+  719  ./Examples/Stereo/stereo_euroc ./Vocabulary/ORBvoc.txt ./Examples/Stereo/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Stereo/EuRoC_TimeStamps/MH01.txt dataset-MH01_stereo./Examples/Stereo/stereo_euroc ./Vocabulary/ORBvoc.txt ./Examples/Stereo/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Stereo/EuRoC_TimeStamps/MH01.txt dataset-MH01_stereo
+  720  ./Examples/Stereo/stereo_euroc ./Vocabulary/ORBvoc.txt ./Examples/Stereo/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Stereo/EuRoC_TimeStamps/MH01.txt dataset-MH01_stereo
+  721  python evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdfpython evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  722  python3 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdfpython evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  723  python2 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdfpython evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  724  python3 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdfpython evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  725  ls
+  726  cd evaluation/
+  727  ls
+  728  sudo nano evaluate_ate_scale.py 
+  729  cd ..
+  730  python3 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdfpython evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  731  cd evaluation/
+  732  sudo nano evaluate_ate_scale.py 
+  733  python3 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdfpython evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  734  python2 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdfpython evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  735  cd ..
+  736  python3 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdfpython evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  737  cd evaluation/
+  738  sudo nano evaluate_ate_scale.py 
+  739  cd ..
+  740  python3 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdfpython evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  741  python2 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdfpython evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  742  python2 evaluation/evaluate_ate_scale.py
+  743  python3 evaluation/evaluate_ate_scale.py
+  744  ls
+  745  cd Examples
+  746  ls
+  747  cd Monocular
+  748  ls
+  749  cat KITTI03.yaml 
+  750  cd ..
+  751  ls
+  752  cat REAMDME.md 
+  753  ls
+  754  cd Monocular-Inertial/
+  755  ls
+  756  cd TUM_IMU/
+  757  ls
+  758  cat dataset-corridor1_512.txt 
+  759  cd ..
+  760  ls
+  761  cd TUM_TimeStamps/
+  762  ls
+  763  cat dataset-magistrale3
+  764  cat dataset-magistrale3_512.txt 
+  765  ls
+  766  clr
+  767  clear
+  768  cd ..
+  769  ls
+  770  cd TUM_TimeStamps/
+  771  ls
+  772  cat dataset-corridor3_512.txt 
+  773  cd ..
+  774  ls
+  775  cd EuRoC_IMU/
+  776  ls
+  777  cat MH02.txt 
+  778  cd ..
+  779  ls
+  780  cd RGB-D
+  781  ls
+  782  cd associations/
+  783  ls
+  784  cd ..
+  785  ls
+  786  cd evaluation/
+  787  ls
+  788  cd Ground_truth/
+  789  ls
+  790  cd EuRoC_imu/
+  791  ls
+  792  cd ..
+  793  cd Examples
+  794  ls
+  795  cd Calibration/
+  796  ls
+  797  cd python_scripts/
+  798  ls
+  799  cd 
+  800  cd Dev/ORB_SLAM3/
+  801  ls
+  802  ifconfig
+  803  df
+  804  lsb-release
+  805  hostnamectl
+  806  ls
+  807  cd Examples
+  808  ls
+  809  cd Stereo
+  810  ls
+  811  cd ..
+  812  ./Examples/Stereo/stereo_kitti ./Vocabulary/ORBvoc.txt ./Examples/Stereo/KITTI00-02.yaml ~/Datasets/Kitti/00
+  813  cd Examples/Stereo
+  814  ls
+  815  cat stereo_kitti
+  816  clear
+  817  cd ..
+  818  ./Examples/Stereo/stereo_euroc ./Vocabulary/ORBvoc.txt ./Examples/Stereo/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Stereo/EuRoC_TimeStamps/MH01.txt
+  819  ./Examples/Stereo/stereo_kitti ./Vocabulary/ORBvoc.txt ./Examples/Stereo/KITTI00-02.yaml ~/Datasets/Kitti/00
+  820  ./Examples/Stereo/stereo_kitti ./Vocabulary/ORBvoc.txt ./Examples/Stereo/Nuance.yaml ~/Datasets/Nuance/00
+  821  conda activate ORB-SLAM
+  822  ls
+  823  cd /dev/
+  824  ls
+  825  cd
+  826  ls
+  827  cd Dev/
+  828  ls
+  829  cd ORB_SLAM3/
+  830  ls
+  831  cat README.md 
+  832  conda activate ORB-SLAM
+  833  cd 
+  834  cd Dev/
+  835  ls
+  836  cd ORB_SLAM3/
+  837  ls
+  838  pwd
+  839  cat Calibration_Tutorial.pdf 
+  840  ls
+  841  cd Examples
+  842  ls
+  843  cat REAMDME.md 
+  844  ls
+  845  cd ..
+  846  ls
+  847  cd Vocabulary/
+  848  ls
+  849  cat ORBvoc.txt
+  850  cd ..
+  851  ./Examples/Stereo/stereo_kitti ./Vocabulary/ORBvoc.txt ./Examples/Stereo/KITTI00-02.yaml ~/Datasets/Kitti/00
+  852  ls
+  853  cd Examples
+  854  ls
+  855  cd Stereo
+  856  ls
+  857  cd ..
+  858  ./Examples/Stereo/stereo_kitti ./Vocabulary/ORBvoc.txt ./Examples/Stereo/KITTI03.yaml ~/Datasets/Kitti/00
+  859  ls
+  860  cd Examples
+  861  ls
+  862  cd Stereo
+  863  ls
+  864  cd ..
+  865  ./Examples/Stereo/stereo_kitti ./Vocabulary/ORBvoc.txt ./Examples/Stereo/KITTI04-12.yaml ~/Datasets/Kitti/00
+  866  ./Examples/Stereo-Inertial/stereo_inertial_realsense_D435i Vocabulary/ORBvoc.txt ./Examples/Stereo-Inertial/RealSense_D435i.yaml
+  867  cd Examples/Stereo-Inertial/
+  868  ls
+  869  cd ..
+  870  ./Examples/Stereo-Inertial/stereo_inertial_realsense_D435i.cc Vocabulary/ORBvoc.txt ./Examples/Stereo-Inertial/RealSense_D435i.yaml
+  871  sudo ./Examples/Stereo-Inertial/stereo_inertial_realsense_D435i.cc Vocabulary/ORBvoc.txt ./Examples/Stereo-Inertial/RealSense_D435i.yaml
+  872  ./Examples/Stereo-Inertial/stereo_inertial_realsense_D435i Vocabulary/ORBvoc.txt ./Examples/Stereo-Inertial/RealSense_D435i.yaml
+  873  ls
+  874  cd Examples
+  875  ls
+  876  cd Stereo
+  877  ls
+  878  cd ..
+  879  ls
+  880  cd ..
+  881  ./Examples/Monocular/mono_euroc ./Vocabulary/ORBvoc.txt ./Examples/Monocular/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Monocular/EuRoC_TimeStamps/MH01.txt dataset-MH01_mono
+  882  ./Examples/Monocular-Inertial/mono_inertial_euroc ./Vocabulary/ORBvoc.txt ./Examples/Monocular-Inertial/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Monocular-Inertial/EuRoC_TimeStamps/MH01.txt dataset-MH01_monoi
+  883  ./Examples/Stereo/stereo_euroc ./Vocabulary/ORBvoc.txt ./Examples/Stereo/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Stereo/EuRoC_TimeStamps/MH01.txt dataset-MH01_stereo
+  884  cd Examples
+  885  ls
+  886  cd Monocular-Inertial/
+  887  ls
+  888  cd EuRoC_IMU/
+  889  ls
+  890  cat MH01.txt 
+  891  ls
+  892  cd ..
+  893  ls
+  894  cd ..
+  895  ls
+  896  cd Stereo
+  897  ls
+  898  cd EuRoC_TimeStamps/
+  899  ls
+  900  cd ..
+  901  ls
+  902  cd Stereo-Inertial/
+  903  ls
+  904  cd ..
+  905  ls
+  906  cd evaluation/
+  907  ls
+  908  cd Ground_truth/
+  909  ls
+  910  cd EuRoC_imu/
+  911  ls
+  912  cd ..
+  913  ./Examples/Stereo/stereo_euroc ./Vocabulary/ORBvoc.txt ./Examples/Stereo/EuRoC.yaml ~/Datasets/EuRoc/MH01 ./Examples/Stereo/EuRoC_TimeStamps/MH01.txt dataset-MH01_stereo
+  914  python evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  915  python3 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  916  python evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  917  sudo nano evaluation/evaluate_ate_scale.py 
+  918  python3 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  919  sudo nano evaluation/evaluate_ate_scale.py 
+  920  sudo cat evaluation/evaluate_ate_scale.py 
+  921  sudo nano evaluation/evaluate_ate_scale.py 
+  922  python3 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  923  sudo nano evaluation/associate.py
+  924  python3 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  925  ls
+  926  cd evaluation/
+  927  ls
+  928  cd Ground_truth/
+  929  ls
+  930  cd EuRoC_
+  931  cd EuRoC_imu/
+  932  ls
+  933  cd ..
+  934  python3 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  935  pwd
+  936  ls
+  937  cat MH01_stereo.pdf 
+  938  61;6;7;21;22;23;24;28;32;42c61;6;7;21;22;23;24;28;32;42c
+  939  pwd
+  940  python3 evaluation/evaluate_ate_scale.py evaluation/Ground_truth/EuRoC_left_cam/MH01_GT.txt f_dataset-MH01_stereo.txt --plot MH01_stereo.pdf
+  941  cat MH01_stereo.pdf 
+  942  pwd
+  943  where anaconda
+  944  cd ..
+  945  conda deactivate
+  946  conda list
+  947  conda activate ORB-SLAM
+  948  cd C:\Client_Final\Client_Final
+  949  pip install -r C:\Client_Final\Client_Final\requirements.txt
+  950  python3 --version
+  951  python --version
+  952  pip3 install -r C:\Client_Final\Client_Final\requirements.txt
+  953  cd C:
+  954  cd \C
+  955  cd C
+  956  ls
+  957  cd /home/
+  958  ls
+  959  cd gpb/
+  960  ls
+  961  cd /home/
+  962  cd
+  963  ls
+  964  pwd
+  965  cd /mnt/c
+  966  ls
+  967  cd Client_Final/Client_Final/
+  968  ls
+  969  pip3 install -r requirements.txt
+  970  ls
+  971  cd SmallModel/
+  972  ls
+  973  python client_yahs.py 
+  974  python3 client_yahs.py 
+  975  python3 client_yahs.py
+  976  cd ..
+  977  history > history.txt

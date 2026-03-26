@@ -1,0 +1,4 @@
+ASCNN - Loss: 0.1134, Accuracy: 0.9744, Precision: 0.9599, Recall: 0.9744, F1 Score: 0.9633, IoU: 0.9744, RMSE: 0.7817
+HOFSG - Loss: 0.1369, Accuracy: 0.9742, Precision: 0.9491, Recall: 0.9742, F1 Score: 0.9615, IoU: 0.9742, RMSE: 0.7852
+SEAT - Loss: 0.1173, Accuracy: 0.9739, Precision: 0.9617, Recall: 0.9739, F1 Score: 0.9632, IoU: 0.9739, RMSE: 0.8009
+Training time: 12271.98 seconds

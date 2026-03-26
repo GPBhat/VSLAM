@@ -1,0 +1,9 @@
+torch
+torchvision
+Pillow
+ultralytics
+scikit-learn
+matplotlib
+motmetrics
+scipy
+numpy

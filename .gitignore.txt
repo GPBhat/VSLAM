@@ -1,0 +1,15 @@
+# virtual environment (VERY IMPORTANT)
+env/
+
+# model files
+*.pth
+*.pt
+
+# training outputs
+runs/
+
+# python cache
+__pycache__/
+
+# logs
+*.log
